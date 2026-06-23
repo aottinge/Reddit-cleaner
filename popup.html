@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reddit cleaner</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="entete-popup">
+      <h1>Reddit cleaner</h1>
+      <p>Choisissez les éléments à afficher sur Reddit.</p>
+    </header>
+
+    <section class="liste-elements" id="liste-elements" aria-label="Éléments de l'interface Reddit"></section>
+
+    <section class="option-extra">
+      <button type="button" class="bouton-bascule" data-id="pleineLargeur" aria-pressed="true">
+        <span class="bouton-libelle">Pleine largeur du contenu</span>
+        <span class="bouton-etat">Activé</span>
+      </button>
+    </section>
+
+    <script src="configuration-elements.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

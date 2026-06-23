@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit cleaner",
+  "version": "1.1.0",
+  "description": "Masque ou affiche les éléments de l'interface Reddit selon vos préférences.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Reddit cleaner — Options d'affichage"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.reddit.com/*"],
+      "css": ["styles.css"],
+      "js": ["configuration-elements.js", "contenu.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
